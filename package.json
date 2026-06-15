@@ -1,0 +1,24 @@
+{
+  "name": "ipi-test-vitest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LouisErvay/ipi-test-vitest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LouisErvay/ipi-test-vitest/issues"
+  },
+  "homepage": "https://github.com/LouisErvay/ipi-test-vitest#readme",
+  "devDependencies": {
+    "vitest": "^4.1.9"
+  }
+}
